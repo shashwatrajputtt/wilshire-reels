@@ -1,0 +1,42 @@
+{
+  "title": "Jhoothi registry - Part 2",
+  "part": 2,
+  "handle": "@wilshirebuildcon",
+  "followLine": "Zameen ka sawaal? Follow karo!",
+  "lead": 0.3,
+  "outro": 3.2,
+  "music": "audio/music.wav",
+  "cast": {
+    "MOHAN": { "name": "MOHAN", "role": "KISAN", "tag": "g", "gender": "m", "age": "adult", "skin": "#D59A6E", "hair": "short", "head": "gamcha", "headC": "#3E9A5A",
+               "mustache": "thin", "top": "kurta", "topC": "#BFD8F2", "sleeves": "long", "bottom": "dhoti", "bottomC": "#F4F1EA", "border": "#3466B8" },
+    "SETH": { "name": "SETH GIRDHARI", "role": "", "tag": "y", "gender": "m", "age": "adult", "skin": "#C98A5E", "hair": "short", "head": "topi", "headC": "#F4F1EA",
+              "mustache": "bushy", "glasses": true, "tilak": true, "top": "kurta", "topC": "#EFE3C6", "vest": "#7E2433", "bottom": "pyjama", "bottomC": "#EFE3C6", "propL": "paper" },
+    "PATWARI": { "name": "MUNSHI JI", "role": "PATWARI", "tag": "b", "gender": "m", "age": "adult", "skin": "#A86E47", "hair": "short", "head": "cap", "headC": "#8A8A92",
+                 "mustache": "thin", "top": "shirt", "topC": "#4A78C8", "bottom": "pant", "bottomC": "#25365E" },
+    "SARPANCH": { "name": "SARPANCH JI", "role": "", "tag": "o", "gender": "m", "age": "old", "skin": "#E2A97E", "hair": "bald", "head": "pagdi", "headC": "#F4F1EA",
+                  "mustache": "bushy", "beard": "short", "glasses": true, "tilak": true, "top": "kurta", "topC": "#F4F1EA", "vest": "#B9A27A", "bottom": "dhoti", "bottomC": "#F4F1EA", "propL": "lathi" },
+    "GUDIYA": { "name": "GUDIYA", "role": "MOHAN KI BETI", "tag": "w", "gender": "f", "age": "kid", "skin": "#D59A6E", "hair": "braid", "top": "kameez", "topC": "#F2C230", "bottom": "salwar", "bottomC": "#E26D9B" }
+  },
+  "lines": [
+    { "text": "पार्ट वन का जवाब: मोहन की दस रुपये की चाल!", "roman": "Part 1 ka jawab: Mohan ki das rupaye ki chaal!",
+      "cap": "PART 1 KA JAWAB: | MOHAN KI {y 10 RUPAYE} KI CHAAL!", "kicker": "part 2" },
+    { "text": "बेटी गुड़िया बोली: बाबा, सच्चा कागज़ सरकारी रिकॉर्ड में भी मिलेगा!", "roman": "Beti Gudiya boli: Baba, sachcha kaagaz sarkari record mein bhi milega!",
+      "cap": "\"{g SACHCHA KAAGAZ} | SARKARI {b RECORD} MEIN BHI MILEGA!\"", "kicker": "gudiya ne kaha" },
+    { "text": "मोहन ने दस रुपये की फ़ीस देकर आरटीआई लगा दी।", "roman": "Mohan ne das rupaye ki fees dekar RTI laga di.",
+      "cap": "{y 10 RUPAYE} KI FEES | AUR {g RTI} LAGA DI!", "kicker": "tehsil mein" },
+    { "text": "सवाल सीधा: दादा जी की वसीयत सरकारी रिकॉर्ड में कहाँ है?", "roman": "Sawaal seedha: Dada ji ki vasiyat sarkari record mein kahan hai?",
+      "cap": "SAWAAL: {y VASIYAT} | RECORD MEIN {r KAHAN HAI?}", "kicker": "rti ka sawaal" },
+    { "text": "उधर सेठ गिरधारी पंचायत में अकड़ा: बीस साल पुरानी वसीयत है!", "roman": "Udhar Seth Girdhari panchayat mein akda: bees saal purani vasiyat hai!",
+      "cap": "SETH BOLA: \"{r 20 SAAL} PURANI | {r VASIYAT} HAI!\"", "kicker": "udhar panchayat mein" },
+    { "text": "तीस दिन बाद जवाब आया, और सरपंच जी ने पढ़ा...", "roman": "Tees din baad jawab aaya, aur Sarpanch ji ne padha...",
+      "cap": "{y 30 DIN} BAAD | {b JAWAB} AAYA...", "kicker": "tees din baad" },
+    { "text": "इस वसीयत का कोई रिकॉर्ड नहीं, बस पिछले महीने की एक नई अर्ज़ी!", "roman": "Is vasiyat ka koi record nahi, bas pichhle mahine ki ek nayi arzi!",
+      "cap": "{r KOI RECORD NAHI!} | BAS {y PICHHLE MAHINE} KI ARZI", "kicker": "sarkari jawab" },
+    { "text": "सेठ का चेहरा सफ़ेद, पटवारी पसीने-पसीने, और ज़मीन मोहन की ही रही!", "roman": "Seth ka chehra safed, patwari paseene-paseene, aur zameen Mohan ki hi rahi!",
+      "cap": "{r SETH FAIL!} | {g ZAMEEN MOHAN KI} HI RAHI!", "kicker": "jhooth pakda gaya" },
+    { "text": "सीख: दस्तख़त से पहले कागज़ पढ़ो, ज़मीन का रिकॉर्ड निकलवाते रहो, और फ़ैसले से पहले वकील से पूछो।", "roman": "Seekh: dastkhat se pehle kaagaz padho, zameen ka record nikalwate raho, aur faisle se pehle vakil se poochho.",
+      "cap": "{y KAAGAZ PADHO} | {y RECORD NIKALWAO} | FAISLE SE PEHLE {g VAKIL/CA} SE POOCHHO", "kicker": "seekh" },
+    { "text": "ज़मीन का सवाल हो तो व्हाट्सऐप करो, और फ़ॉलो ज़रूर करो!", "roman": "Zameen ka sawaal ho to WhatsApp karo, aur follow zaroor karo!",
+      "cap": "ZAMEEN KA SAWAAL? | {g WHATSAPP} KARO!", "kicker": "wilshire buildcon" }
+  ]
+}
