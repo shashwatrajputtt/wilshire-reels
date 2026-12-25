@@ -1,0 +1,41 @@
+{
+  "title": "Sampada-2 aapatti alert",
+  "part": 1,
+  "handle": "@wilshirebuildcon",
+  "followLine": "Zameen ka sawaal? Follow karo!",
+  "lead": 0.3,
+  "outro": 3.0,
+  "music": "audio/music.wav",
+  "cast": {
+    "SUNITA": { "name": "SUNITA", "role": "ZAMEEN MAALKIN", "tag": "g", "gender": "f", "age": "adult", "skin": "#D59A6E", "hair": "bun", "head": "pallu", "headC": "#2E8B6B",
+                "top": "blouse", "topC": "#F2C230", "bottom": "saree", "bottomC": "#2E8B6B", "palluC": "#2E8B6B", "border": "#F4F1EA", "bindi": "#D33A3A", "bangles": "#F2C230" },
+    "PAPPU": { "name": "PAPPU", "role": "DALAL", "tag": "y", "gender": "m", "age": "adult", "build": "fat", "skin": "#C98A5E", "hair": "short", "head": "none",
+               "mustache": "handlebar", "top": "shirt", "topC": "#E8742A", "pattern": "stripe", "patC": "#7E2433", "bottom": "pant", "bottomC": "#1A1C24", "propL": "phone" },
+    "MUNSHI": { "name": "UP PANJIYAK", "role": "SUB-REGISTRAR", "tag": "b", "gender": "m", "age": "adult", "skin": "#A86E47", "hair": "short", "head": "none",
+                "mustache": "thin", "glasses": true, "top": "shirt", "topC": "#4A78C8", "bottom": "pant", "bottomC": "#25365E" },
+    "MANOJ": { "name": "MANOJ", "role": "KHARIDAAR", "tag": "o", "gender": "m", "age": "young", "skin": "#E2A97E", "hair": "side", "head": "none",
+               "top": "kurta", "topC": "#BFD8F2", "bottom": "pyjama", "bottomC": "#F4F1EA", "propL": "note" }
+  },
+  "lines": [
+    { "text": "एक ज़मीन, दो खरीदार! दलाल पप्पू का पुराना खेल!", "roman": "Ek zameen, do kharidaar! Dalal Pappu ka purana khel!",
+      "cap": "{r EK ZAMEEN,} | {r DO KHARIDAAR!}", "kicker": "kalpanik kahani" },
+    { "text": "सुनीता की पुश्तैनी ज़मीन पर घर का झगड़ा चल रहा था।", "roman": "Sunita ki pushtaini zameen par ghar ka jhagda chal raha tha.",
+      "cap": "{g SUNITA} KI {y ZAMEEN} | PAR GHAR KA {r JHAGDA}", "kicker": "sunita ki zameen" },
+    { "text": "और पप्पू चुपके से वही ज़मीन बेचने निकल पड़ा।", "roman": "Aur Pappu chupke se wahi zameen bechne nikal pada.",
+      "cap": "{r PAPPU} CHUPKE SE | {y ZAMEEN BECHNE} NIKLA", "kicker": "dalal ki chaal" },
+    { "text": "पहले ऐसी आपत्तियाँ दफ़्तर के रजिस्टर में दबी रह जाती थीं।", "roman": "Pehle aisi aapattiyan daftar ke register mein dabi reh jati thin.",
+      "cap": "PEHLE {r AAPATTI} | {y REGISTER} MEIN DABI THI", "kicker": "pehle aisa tha" },
+    { "text": "अब संपदा-टू में आपत्ति और कोर्ट का स्टे ऑनलाइन दर्ज होगा!", "roman": "Ab Sampada-2 mein aapatti aur court ka stay online darj hoga!",
+      "cap": "AB {b SAMPADA-2} MEIN | {g AAPATTI} AUR {g STAY} | {y ONLINE} DARJ!", "kicker": "naya feature" },
+    { "text": "सुनीता ने पाँच सौ रुपये की रसीद कटवाई और आपत्ति दर्ज करा दी।", "roman": "Sunita ne paanch sau rupaye ki raseed katwayi aur aapatti darj kara di.",
+      "cap": "{y 500 RUPAYE} KI RASEED | AUR {g AAPATTI DARJ}", "kicker": "sunita ne kiya" },
+    { "text": "रजिस्ट्री के दिन उप-पंजीयक की स्क्रीन पर लाल अलर्ट चमका...", "roman": "Registry ke din up-panjiyak ki screen par laal alert chamka...",
+      "cap": "REGISTRY KE DIN | SUB-REGISTRAR KI {b SCREEN} PAR | {r LAAL ALERT!}", "kicker": "registry ke din" },
+    { "text": "पप्पू की चाल पकड़ी गई, और खरीदार बाल-बाल बच गया!", "roman": "Pappu ki chaal pakdi gayi, aur kharidaar baal-baal bach gaya!",
+      "cap": "{r PAPPU KI CHAAL} PAKDI GAYI | KHARIDAAR {g BAL-BAL} BACHA", "kicker": "twist" },
+    { "text": "सीख: मालिक के नाम और खसरा नंबर से आपत्ति जँचवाइए, पुराने कागज़ देखिए, और फ़ैसले से पहले वकील या सीए से पूछिए।", "roman": "Seekh: malik ke naam aur khasra number se aapatti janchwaiye, purane kaagaz dekhiye, aur faisle se pehle vakil ya CA se poochhiye.",
+      "cap": "{y NAAM + KHASRA} SE | {g AAPATTI} JANCHO | FAISLE SE PEHLE | {g VAKIL / CA} SE POOCHHO", "kicker": "seekh" },
+    { "text": "ज़मीन का सवाल हो तो व्हाट्सऐप करो, और फ़ॉलो ज़रूर करो!", "roman": "Zameen ka sawaal ho to WhatsApp karo, aur follow zaroor karo!",
+      "cap": "ZAMEEN KA SAWAAL? | {g WHATSAPP} KARO!", "kicker": "wilshire buildcon" }
+  ]
+}
