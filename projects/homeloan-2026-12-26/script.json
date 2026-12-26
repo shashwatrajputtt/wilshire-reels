@@ -1,0 +1,124 @@
+{
+ "title": "Home loan EMI wahi, saal badhe",
+ "part": 1,
+ "handle": "@wilshirebuildcon",
+ "followLine": "Zameen ka sawaal? Follow karo!",
+ "lead": 0.3,
+ "outro": 3.0,
+ "music": "audio/music.wav",
+ "cast": {
+  "RAMESH": {
+   "name": "RAMESH",
+   "role": "HOME LOAN KHARIDAAR",
+   "tag": "g",
+   "gender": "m",
+   "age": "adult",
+   "skin": "#D59A6E",
+   "hair": "short",
+   "head": "none",
+   "top": "shirt",
+   "topC": "#BFD8F2",
+   "bottom": "pant",
+   "bottomC": "#25365E"
+  },
+  "BALWANT": {
+   "name": "BALWANT",
+   "role": "LOAN AGENT",
+   "tag": "r",
+   "gender": "m",
+   "age": "adult",
+   "build": "fat",
+   "skin": "#C98A5E",
+   "hair": "short",
+   "head": "none",
+   "mustache": "handlebar",
+   "top": "shirt",
+   "topC": "#7A3E9D",
+   "pattern": "stripe",
+   "patC": "#F2C230",
+   "bottom": "pant",
+   "bottomC": "#1A1C24",
+   "propL": "phone"
+  },
+  "MANAGER": {
+   "name": "BANK MANAGER",
+   "role": "SAHI JAANKARI",
+   "tag": "b",
+   "gender": "f",
+   "age": "adult",
+   "skin": "#E2A97E",
+   "hair": "bun",
+   "head": "none",
+   "glasses": true,
+   "top": "blouse",
+   "topC": "#2B5BB8",
+   "bottom": "saree",
+   "bottomC": "#1E3A6E",
+   "palluC": "#1E3A6E",
+   "border": "#F2C230",
+   "bindi": "#D33A3A"
+  }
+ },
+ "lines": [
+  {
+   "text": "आरबीआई ने रेपो रेट छह प्रतिशत किया, और बैंकों ने होम लोन महँगे कर दिए!",
+   "roman": "RBI ne repo rate chhah pratishat kiya, aur banks ne home loan mehnge kar diye!",
+   "cap": "{y RBI} NE {r REPO RATE 6%} KIYA | {r BANKS NE HOME LOAN} | {r MEHNGE KIYE!}",
+   "kicker": "asli khabar"
+  },
+  {
+   "text": "रमेश का पचास लाख का होम लोन चल रहा था।",
+   "roman": "Ramesh ka pachaas lakh ka home loan chal raha tha.",
+   "cap": "{g RAMESH} KA {y ₹50 LAKH} | {y HOME LOAN} CHAL RAHA",
+   "kicker": "kalpanik kahani"
+  },
+  {
+   "text": "एजेंट बलवंत बोला, ईएमआई वही रहेगी, टेंशन मत लो!",
+   "roman": "Agent Balwant bola, EMI wahi rahegi, tension mat lo!",
+   "cap": "{r BALWANT:} “EMI {y WAHI RAHEGI!}” | TENSION MAT LO!",
+   "kicker": "chalaak agent"
+  },
+  {
+   "text": "पर रमेश ने बैंक से लोन स्टेटमेंट माँग लिया।",
+   "roman": "Par Ramesh ne bank se loan statement maang liya.",
+   "cap": "PAR {g RAMESH} NE {b BANK} SE | {y LOAN STATEMENT} MAANG LIYA",
+   "kicker": "ramesh ne kiya"
+  },
+  {
+   "text": "अक्सर बैंक ईएमआई वही रखते हैं, और लोन के साल चुपचाप बढ़ा देते हैं!",
+   "roman": "Aksar bank EMI wahi rakhte hain, aur loan ke saal chupchaap badha dete hain!",
+   "cap": "EMI {y WAHI,} PAR LOAN KE | {r SAAL} {r CHUPCHAAP} | {r BADH JAATE HAIN!}",
+   "kicker": "asli baat"
+  },
+  {
+   "text": "पचास लाख, बीस साल के लोन पर, आधा प्रतिशत मतलब, करीब पंद्रह-सत्रह सौ रुपये महीना!",
+   "roman": "Pachaas lakh, bees saal ke loan par, aadha pratishat matlab, kareeb pandrah-satrah sau rupaye mahina!",
+   "cap": "{y ₹50 LAKH, 20 SAAL} | 0.5% MATLAB KAREEB | {r ₹1,500-1,700} MAHINA!",
+   "kicker": "hisaab (udaharan)"
+  },
+  {
+   "text": "रमेश ने रीसेट डेट पूछी, और बलवंत का झूठ पकड़ा गया!",
+   "roman": "Ramesh ne reset date poochhi, aur Balwant ka jhooth pakda gaya!",
+   "cap": "{g RAMESH} NE {y RESET DATE} | POOCHHI, {r BALWANT KA} | {r JHOOTH} PAKDA GAYA!",
+   "kicker": "twist"
+  },
+  {
+   "text": "सीख: स्टेटमेंट और रीसेट डेट देखिए, और बैंक से ईएमआई बनाम साल का हिसाब पूछिए।",
+   "roman": "Seekh: statement aur reset date dekhiye, aur bank se EMI banam saal ka hisaab poochhiye.",
+   "cap": "{g STATEMENT} + {g RESET DATE} | DEKHO, BANK SE | {y EMI vs SAAL} POOCHHO",
+   "kicker": "seekh"
+  },
+  {
+   "text": "फैसले से पहले वकील या सीए से ज़रूर पूछिए।",
+   "roman": "Faisle se pehle vakil ya CA se zaroor poochhiye.",
+   "cap": "FAISLE SE PEHLE | {g VAKIL / CA} SE | {g ZAROOR} POOCHHO",
+   "kicker": "seekh"
+  },
+  {
+   "text": "प्रॉपर्टी का सवाल हो तो व्हाट्सऐप करें, और फॉलो ज़रूर करें!",
+   "roman": "Property ka sawaal ho to WhatsApp karein, aur follow zaroor karein!",
+   "cap": "PROPERTY KA SAWAAL? | {g WHATSAPP} KARO, | {y FOLLOW} KARO!",
+   "kicker": "wilshire buildcon"
+  }
+ ]
+}
