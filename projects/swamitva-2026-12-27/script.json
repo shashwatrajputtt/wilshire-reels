@@ -1,0 +1,126 @@
+{
+ "title": "Swamitva free registry aur dalal ka jhooth",
+ "part": 1,
+ "handle": "@wilshirebuildcon",
+ "followLine": "Zameen ka sawaal? Follow karo!",
+ "lead": 0.3,
+ "outro": 3.0,
+ "music": "audio/music.wav",
+ "cast": {
+  "KISHAN": {
+   "name": "KISHAN",
+   "role": "GAON KA MAALIK",
+   "tag": "g",
+   "gender": "m",
+   "age": "adult",
+   "skin": "#D59A6E",
+   "hair": "short",
+   "head": "gamcha",
+   "mustache": "thin",
+   "top": "kurta",
+   "topC": "#F1ECDD",
+   "bottom": "dhoti",
+   "bottomC": "#F4F1EA"
+  },
+  "CHUNNILAL": {
+   "name": "CHUNNILAL",
+   "role": "CHALAAK DALAL",
+   "tag": "r",
+   "gender": "m",
+   "age": "adult",
+   "build": "fat",
+   "skin": "#C98A5E",
+   "hair": "short",
+   "head": "safa",
+   "headC": "#E8742A",
+   "headC2": "#F2C230",
+   "mustache": "handlebar",
+   "top": "kurta",
+   "topC": "#7C1F2E",
+   "vest": "#1A1C24",
+   "bottom": "pyjama",
+   "bottomC": "#1A1C24",
+   "propL": "paper"
+  },
+  "OFFICER": {
+   "name": "HELPDESK",
+   "role": "SAHI JAANKARI",
+   "tag": "b",
+   "gender": "f",
+   "age": "adult",
+   "skin": "#E2A97E",
+   "hair": "bun",
+   "head": "none",
+   "glasses": true,
+   "top": "blouse",
+   "topC": "#2B5BB8",
+   "bottom": "saree",
+   "bottomC": "#1E3A6E",
+   "palluC": "#1E3A6E",
+   "border": "#F2C230",
+   "bindi": "#D33A3A"
+  }
+ },
+ "lines": [
+  {
+   "text": "स्वामित्व योजना में गाँव के घर-प्लॉट की रजिस्ट्री पर स्टाम्प ड्यूटी और फीस नहीं!",
+   "roman": "Swamitva yojana mein gaon ke ghar-plot ki registry par stamp duty aur fees nahi!",
+   "cap": "{y SWAMITVA YOJANA:} GAON KE | {y GHAR-PLOT KI REGISTRY} | {g STAMP DUTY + FEES NAHI!}",
+   "kicker": "asli niyam"
+  },
+  {
+   "text": "गाँव के किशन के पास पुश्तैनी घर था।",
+   "roman": "Gaon ke Kishan ke paas pushtaini ghar tha.",
+   "cap": "{g KISHAN} KE PAAS | {y PUSHTAINI GHAR} THA",
+   "kicker": "kalpanik kahani"
+  },
+  {
+   "text": "दलाल चुन्नीलाल बोला, पाँच हज़ार दो, तभी रजिस्ट्री होगी!",
+   "roman": "Dalal Chunnilal bola, paanch hazaar do, tabhi registry hogi!",
+   "cap": "{r CHUNNILAL:} “{y ₹5,000 DO,} | TABHI {y REGISTRY} HOGI!”",
+   "kicker": "chalaak dalal"
+  },
+  {
+   "text": "किशन ने पंचायत और सरकारी हेल्पडेस्क से पूछा।",
+   "roman": "Kishan ne panchayat aur sarkari helpdesk se poochha.",
+   "cap": "{g KISHAN} NE {b PANCHAYAT} AUR | {b SARKARI HELPDESK} SE {y POOCHHA}",
+   "kicker": "kishan ne kiya"
+  },
+  {
+   "text": "पता चला, स्टाम्प ड्यूटी और फीस सरकार ने माफ़ रखी है!",
+   "roman": "Pata chala, stamp duty aur fees sarkar ne maaf rakhi hai!",
+   "cap": "{y STAMP DUTY} + {y FEES} | {g SARKAR NE} {g MAAF} RAKHI!",
+   "kicker": "asli baat"
+  },
+  {
+   "text": "पर इंदौर में भाइयों के हिस्से और नाम की गलती से रजिस्ट्री अटक रही है।",
+   "roman": "Par Indore mein bhaiyon ke hisse aur naam ki galti se registry atak rahi hai.",
+   "cap": "PAR {b INDORE} MEIN {r BHAIYON KE HISSE,} | {r NAAM KI GALTI} SE | REGISTRY {r ATAK} RAHI",
+   "kicker": "ek dikkat (patrika, 22 dec)"
+  },
+  {
+   "text": "किशन ने रिकॉर्ड ठीक करवाए, और चुन्नीलाल का झूठ पकड़ा गया!",
+   "roman": "Kishan ne record theek karwaye, aur Chunnilal ka jhooth pakda gaya!",
+   "cap": "{g KISHAN} NE {y RECORD} | {g THEEK} KARWAYE, {r CHUNNILAL KA} | {r JHOOTH} PAKDA GAYA!",
+   "kicker": "twist"
+  },
+  {
+   "text": "सीख: पैसे से पहले सरकारी जानकारी जाँचिए, और रिकॉर्ड ठीक रखिए।",
+   "roman": "Seekh: paise se pehle sarkari jaankari jaanchiye, aur record theek rakhiye.",
+   "cap": "PAISE SE PEHLE | {g SARKARI JAANKARI} {g JAANCHO,} | {y RECORD} THEEK RAKHO",
+   "kicker": "seekh"
+  },
+  {
+   "text": "फैसले से पहले वकील या सीए से ज़रूर पूछिए।",
+   "roman": "Faisle se pehle vakil ya CA se zaroor poochhiye.",
+   "cap": "FAISLE SE PEHLE | {g VAKIL / CA} SE | {g ZAROOR} POOCHHO",
+   "kicker": "seekh"
+  },
+  {
+   "text": "प्रॉपर्टी का सवाल? व्हाट्सऐप करें, और फॉलो करें!",
+   "roman": "Property ka sawaal ho to WhatsApp karein, aur follow zaroor karein!",
+   "cap": "PROPERTY KA SAWAAL? | {g WHATSAPP} KARO, | {y FOLLOW} KARO!",
+   "kicker": "wilshire buildcon"
+  }
+ ]
+}
