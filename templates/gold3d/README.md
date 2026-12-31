@@ -1,4 +1,4 @@
-# gold3d: Wilshire Buildcon ki FIXED reel theme (approved 30 Dec 2026)
+# gold3d (PURANI theme, 31 Dec 2026 se band; ab templates/aadmi3d use karo)
 
 Reference video: `templates/gold3d-reference.mp4`. Har nayi reel isi jaisi dikhni chahiye.
 
